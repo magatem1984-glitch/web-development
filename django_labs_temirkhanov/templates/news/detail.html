@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+{% block content %}
+  <article class="list-panel news-detail">
+    <p class="news-meta">{{ item.category }} · {{ item.created_at|date:"d.m.Y H:i" }}</p>
+    <h1 class="page-title">{{ title }}</h1>
+    {% if item.photo %}
+      <img src="{{ item.photo.url }}" alt="Иллюстрация к новости «{{ item.title }}»">
+    {% endif %}
+    {{ item.content|linebreaks }}
+  </article>
+  <p><a href="{% url 'news:index' %}">Все новости</a></p>
+{% endblock %}

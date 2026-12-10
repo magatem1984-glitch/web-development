@@ -1,0 +1,25 @@
+{% load static %}
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ title }} · Студенческий журнал</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="{% static 'news/site.css' %}">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="container site-nav" aria-label="Основная навигация">
+      <a class="brand" href="{% url 'news:index' %}">Студенческий журнал</a>
+      <div class="nav-links">
+        <a href="{% url 'news:index' %}"{% if request.resolver_match.app_name == 'news' %} aria-current="page"{% endif %}>Новости</a>
+        <a href="{% url 'comments:index' %}"{% if request.resolver_match.app_name == 'comments' %} aria-current="page"{% endif %}>Комментарии</a>
+        <a href="{% url 'library:index' %}"{% if request.resolver_match.app_name == 'library' %} aria-current="page"{% endif %}>Библиотека</a>
+        <a href="{% url 'admin:index' %}">Админка</a>
+      </div>
+    </nav>
+  </header>
+  <main class="container site-main">{% block content %}{% endblock %}</main>
+</body>
+</html>

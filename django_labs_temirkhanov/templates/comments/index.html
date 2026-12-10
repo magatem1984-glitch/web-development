@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+{% block content %}
+  <h1 class="page-title">{{ title }}</h1>
+  {% for comment in comments %}
+    <article class="list-panel">
+      <h2 class="h5">{{ comment.user_name }} · {{ comment.rating }}/5</h2>
+      {{ comment.text|linebreaks }}
+      <time class="news-meta">{{ comment.created_at|date:"d.m.Y H:i" }}</time>
+    </article>
+  {% empty %}
+    <p>Пока нет комментариев, прошедших модерацию.</p>
+  {% endfor %}
+{% endblock %}

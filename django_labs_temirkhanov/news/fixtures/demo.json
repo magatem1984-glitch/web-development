@@ -1,0 +1,129 @@
+[
+  {
+    "model": "news.category",
+    "pk": 1,
+    "fields": {
+      "title": "Учёба"
+    }
+  },
+  {
+    "model": "news.category",
+    "pk": 2,
+    "fields": {
+      "title": "Библиотека"
+    }
+  },
+  {
+    "model": "news.news",
+    "pk": 1,
+    "fields": {
+      "title": "Практикум по Django",
+      "content": "На практикуме разберём маршруты и шаблоны Django.\nНачнём с простого контроллера и выведем данные из SQLite.",
+      "created_at": "2026-12-04T11:00:00Z",
+      "updated_at": "2026-12-04T11:00:00Z",
+      "photo": "",
+      "is_published": true,
+      "category": 1
+    }
+  },
+  {
+    "model": "news.news",
+    "pk": 2,
+    "fields": {
+      "title": "Новые книги в читальном зале",
+      "content": "В читальном зале появилась подборка книг по программированию и базам данных.\nКниги доступны для работы в зале.",
+      "created_at": "2026-12-03T11:00:00Z",
+      "updated_at": "2026-12-03T11:00:00Z",
+      "photo": "",
+      "is_published": true,
+      "category": 2
+    }
+  },
+  {
+    "model": "news.news",
+    "pk": 3,
+    "fields": {
+      "title": "Черновик объявления",
+      "content": "Эта запись пока видна только в админке.",
+      "created_at": "2026-12-02T11:00:00Z",
+      "updated_at": "2026-12-02T11:00:00Z",
+      "photo": "",
+      "is_published": false,
+      "category": 1
+    }
+  },
+  {
+    "model": "comments.comment",
+    "pk": 1,
+    "fields": {
+      "user_name": "Анна",
+      "email": "anna@example.com",
+      "text": "Пример с фильтрацией пригодился на практикуме.",
+      "created_at": "2026-12-04T08:30:00Z",
+      "is_moderated": true,
+      "rating": 5
+    }
+  },
+  {
+    "model": "comments.comment",
+    "pk": 2,
+    "fields": {
+      "user_name": "Иван",
+      "email": "ivan@example.com",
+      "text": "Ожидает проверки модератором.",
+      "created_at": "2026-12-04T08:32:00Z",
+      "is_moderated": false,
+      "rating": 4
+    }
+  },
+  {
+    "model": "library.author",
+    "pk": 1,
+    "fields": {
+      "first_name": "Александр",
+      "last_name": "Пушкин",
+      "biography": "Русский поэт и прозаик.",
+      "photo": ""
+    }
+  },
+  {
+    "model": "library.author",
+    "pk": 2,
+    "fields": {
+      "first_name": "Николай",
+      "last_name": "Гоголь",
+      "biography": "Русский писатель и драматург.",
+      "photo": ""
+    }
+  },
+  {
+    "model": "library.book",
+    "pk": 1,
+    "fields": {
+      "title": "Капитанская дочка",
+      "year": 2020,
+      "isbn": "978-5-04-111111-1",
+      "author": 1
+    }
+  },
+  {
+    "model": "library.book",
+    "pk": 2,
+    "fields": {
+      "title": "Дубровский",
+      "year": 2021,
+      "isbn": "978-5-04-222222-2",
+      "author": 1
+    }
+  },
+  {
+    "model": "library.book",
+    "pk": 3,
+    "fields": {
+      "title": "Мёртвые души",
+      "year": 2022,
+      "isbn": "978-5-04-333333-3",
+      "author": 2
+    }
+  }
+]

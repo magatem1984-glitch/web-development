@@ -1,0 +1,41 @@
+:root {
+  --ink: #172525;
+  --accent: #185e52;
+  --border: #dce5e1;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; background: #f5f8f6; color: var(--ink); font: 16px/1.55 system-ui, sans-serif; }
+.container { width: min(100% - 32px, 1040px); margin-inline: auto; }
+.site-header { background: white; border-bottom: 1px solid var(--border); }
+.site-nav { min-height: 65px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px 24px; padding-block: 12px; }
+.brand { font-weight: 720; font-size: 19px; color: var(--ink); text-decoration: none; }
+.nav-links { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+.nav-links a { color: #435550; text-decoration: none; }
+.nav-links a:hover, .nav-links a[aria-current] { color: var(--accent); text-decoration: underline; text-underline-offset: 5px; }
+.site-main { padding-block: 38px 56px; }
+.page-title { margin: 0 0 22px; font-size: clamp(32px, 5vw, 46px); letter-spacing: -.035em; font-weight: 750; }
+.page-time { color: #4a6058; margin: -14px 0 22px; font-size: .9rem; }
+.news-list { display: grid; gap: 18px; }
+.news-card { display: grid; grid-template-columns: minmax(0, 1fr) 230px; overflow: hidden; background: white; border: 1px solid var(--border); border-radius: 12px; }
+.news-body { padding: 21px 24px; }
+.news-body h2 { font-size: 1.33rem; margin: 10px 0; }
+.news-body .text-danger { color: #a82f39; }
+.news-body .text-success { color: #17684d; }
+.news-body p { margin: 0 0 13px; }
+.news-meta { color: #4a6058; font-size: .875rem; }
+.news-photo { min-height: 174px; display: grid; place-items: center; background: #e8f1eb; color: #4a6058; }
+.news-photo img { width: 100%; height: 100%; object-fit: cover; }
+.news-detail img { max-width: 100%; height: auto; border-radius: 8px; }
+.site-main a { color: var(--accent); }
+.list-panel { padding: 18px 22px; border: 1px solid var(--border); background: white; border-radius: 10px; }
+.list-panel + .list-panel { margin-top: 12px; }
+.library-table { width: 100%; border-collapse: collapse; }
+.library-table td, .library-table th { padding: 10px 12px; text-align: left; border-bottom: 1px solid var(--border); }
+.table-scroll { overflow-x: auto; }
+@media (max-width: 620px) {
+  .site-main { padding-block: 25px 38px; }
+  .news-card { grid-template-columns: minmax(0, 1fr); }
+  .news-photo { min-height: 110px; min-width: 0; }
+  .news-photo img { height: auto; max-height: 230px; }
+}

@@ -1,0 +1,26 @@
+{% extends 'base.html' %}
+{% block content %}
+  <h1 class="page-title">{{ title }}</h1>
+  <p class="page-time">Время просмотра {% now "d.m.Y H:i" %}</p>
+  <div class="news-list">
+    {% for item in news %}
+      <article class="card news-card">
+        <div class="news-body">
+          <div class="news-meta">{{ item.category_name }} · {{ item.created_at|date:"d.m.Y H:i" }}</div>
+          <h2 class="{% cycle 'text-danger' 'text-success' %}">{{ forloop.counter }}. {{ item.title }}</h2>
+          <p>{{ item.content|truncatewords:35|linebreaksbr }}</p>
+          <a href="{% url 'news:detail' item.pk %}">Читать новость</a>
+        </div>
+        <div class="news-photo">
+          {% if item.photo %}
+            <img src="{{ item.photo.url }}" alt="Иллюстрация к новости «{{ item.title }}»">
+          {% else %}
+            <span>Без фотографии</span>
+          {% endif %}
+        </div>
+      </article>
+    {% empty %}
+      <p>Пока нет опубликованных новостей.</p>
+    {% endfor %}
+  </div>
+{% endblock %}

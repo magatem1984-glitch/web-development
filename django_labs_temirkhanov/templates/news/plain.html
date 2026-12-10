@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>{{ title }}</title>
+</head>
+<body>
+  <h1>{{ title }}</h1>
+  {% for item in news %}
+    <article>
+      <h2>{{ item.title }}</h2>
+      <p>{{ item.content|linebreaksbr }}</p>
+      <p>{{ item.created_at|date:"d.m.Y H:i" }}</p>
+    </article>
+  {% empty %}
+    <p>Пока нет опубликованных новостей.</p>
+  {% endfor %}
+</body>
+</html>
