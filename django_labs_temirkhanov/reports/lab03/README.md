@@ -138,3 +138,5 @@ class CategoryAdmin(admin.ModelAdmin):
 На странице показаны опубликованные новости. Поиск в админке находит запись по заголовку, а сохранение формы работает с пустым полем фотографии.
 
 [Документация Django Admin](https://docs.djangoproject.com/en/5.2/ref/contrib/admin/)
+
+[Ссылка на репозиторий](https://github.com/magatem1984-glitch/web-development)
