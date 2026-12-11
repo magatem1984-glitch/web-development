@@ -115,3 +115,4 @@
 
 - [Теги и фильтры Django](https://docs.djangoproject.com/en/5.2/ref/templates/builtins/)
 - [Bootstrap 5](https://getbootstrap.com/docs/5.3/getting-started/introduction/)
+- [Ссылка на репозиторий](https://github.com/magatem1984-glitch/web-development)
