@@ -79,6 +79,7 @@ def test_page(request):
 
 
 ![Ответ вложенного маршрута /news/test/](screens/test.png)
+[Ссылка на репозиторий](https://github.com/magatem1984-glitch/web-development)
 
 Ответ вложенного маршрута /news/test/
 
