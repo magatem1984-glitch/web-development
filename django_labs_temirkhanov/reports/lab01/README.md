@@ -87,4 +87,5 @@ def test_page(request):
 Оба URL возвращают свой текст. Префикс `news/` задаётся один раз, а вложенные маршруты определяются отдельно.
 
 [Документация Django по маршрутизации](https://docs.djangoproject.com/en/5.2/topics/http/urls/)
+
 [Ссылка на репозиторий](https://github.com/magatem1984-glitch/web-development)
